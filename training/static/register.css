@@ -5,3 +5,5 @@
 .audit-table{overflow-x:auto}.audit-table table{border-collapse:collapse;width:100%}.audit-table th,.audit-table td{text-align:left;vertical-align:top;padding:.55rem;border-bottom:1px solid #ddd}
 
 .audit-export{display:inline-block;background:#234f80;color:white;padding:.4rem .8rem;border-radius:.4rem;text-decoration:none}
+
+main{max-width:72rem}h1{font-size:clamp(1.75rem,4vw,2.6rem)}.row{margin:0;border:0;border-bottom:1px solid #cdd6e1;border-radius:0;padding:.8rem 1rem}.row p,.audit-table{font-variant-numeric:tabular-nums}.audit-table{padding:0}.audit-table th{background:#e5ebf2}.audit-table tbody tr:nth-child(even){background:#f7f9fb}.audit-table td,.audit-table th{padding:.65rem}.row:focus-within{outline:2px solid #234f80;outline-offset:-2px}
